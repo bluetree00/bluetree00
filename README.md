@@ -1,107 +1,306 @@
+
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2563EB&height=190&section=header&text=Beomkyu%20Kim&fontSize=52&fontColor=FFFFFF&desc=Unity%20Game%20Client%20Developer&descSize=19&descAlignY=70" alt="Beomkyu Kim - Unity Game Client Developer" />
-  <a href="https://github.com/bluetree00"><img src="https://img.shields.io/badge/GitHub-bluetree00-181717?style=flat-square&logo=github" alt="GitHub" /></a>
-  <a href="https://store.steampowered.com/app/4488270/"><img src="https://img.shields.io/badge/Steam-RelicFairy-171A21?style=flat-square&logo=steam" alt="Steam" /></a>
-  <a href="mailto:bg000727@naver.com"><img src="https://img.shields.io/badge/Email-Contact-2563EB?style=flat-square" alt="Email" /></a>
+
+# Beomkyu Kim | 김범규
+
+### Unity Game Client Developer
+
+**Gameplay Systems · Game Architecture · Steam Release**
+
+<a href="https://github.com/bluetree00">
+  <img src="https://img.shields.io/badge/GitHub-bluetree00-181717?style=flat-square&logo=github&logoColor=white"/>
+</a>
+<a href="https://store.steampowered.com/app/4488270/">
+  <img src="https://img.shields.io/badge/Steam-RelicFairy-171A21?style=flat-square&logo=steam&logoColor=white"/>
+</a>
+<a href="mailto:bg000727@naver.com">
+  <img src="https://img.shields.io/badge/Email-Contact-2563EB?style=flat-square&logo=gmail&logoColor=white"/>
+</a>
+
 </div>
+
+---
 
 ## About Me
 
-Unity와 C#을 중심으로 게임플레이 시스템을 개발하는 게임 클라이언트 개발자 김범규입니다.
-기획, 시스템 설계, 콘텐츠 구현, QA 및 Steam 정식 출시까지 게임 개발의 전 과정을 경험했습니다.
-전투 시스템, 데이터 기반 설계, 런타임 상태 관리에 관심을 두고 있으며, C#과 CS 기초 및 독립적인 구현 역량을 지속적으로 강화하고 있습니다.
+Unity와 C#을 중심으로 게임플레이 시스템을 개발하는 게임 클라이언트 개발자입니다.
 
-## Featured Project — RelicFairy
+게임 기획부터 시스템 설계, 콘텐츠 구현, QA 및 Steam 정식 출시까지 게임 개발의 전 과정을 경험했습니다.
+
+- Unity 기반 게임 클라이언트 및 게임플레이 시스템 개발
+- 데이터 기반 전투 시스템 및 게임 아키텍처 설계
+- 런타임 상태 관리 및 리소스 관리
+- Steam 플랫폼 연동 및 게임 정식 출시
+- AI 개발 도구를 활용한 개발 및 검증 워크플로우
+
+---
+
+## 01. Featured Project
+
+### RelicFairy
 
 <div align="center">
   <a href="https://store.steampowered.com/app/4488270/">
-    <img width="720" src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4488270/640633e62d88497df73968585a228d8e0918ce7f/header.jpg?t=1796292130" alt="RelicFairy 공식 Steam 캡슐 이미지" />
+    <img width="460" src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4488270/640633e62d88497df73968585a228d8e0918ce7f/header.jpg?t=1796292130" alt="RelicFairy"/>
   </a>
+
+  <br/>
+
+  <a href="https://store.steampowered.com/app/4488270/">
+    <img src="https://img.shields.io/badge/Steam-Play%20Now-171A21?style=for-the-badge&logo=steam&logoColor=white"/>
+  </a>
+  <a href="https://github.com/bluetree00/RelicFairy">
+    <img src="https://img.shields.io/badge/GitHub-Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+
+  <br/>
+
+  <img src="https://img.shields.io/badge/Status-Released-238636?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Release-2026.12.02-2563EB?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Platform-Windows-0078D6?style=flat-square"/>
+
 </div>
 
-**Dark Fantasy · Roguelike Action RPG · Windows / Steam**
+#### Dark Fantasy Roguelike Action RPG
 
-[![RelicFairy Steam](https://img.shields.io/badge/Steam-Play%20RelicFairy-171A21?style=for-the-badge&logo=steam)](https://store.steampowered.com/app/4488270/)
-[![Source](https://img.shields.io/badge/GitHub-Source%20Code-181717?style=for-the-badge&logo=github)](https://github.com/bluetree00/RelicFairy)
+기사의 유물과 무기 진화, 룬 보드, 서약 시스템을 조합하여 자신만의 전투 빌드를 구성하는 다크 판타지 로그라이크 액션 RPG입니다.
 
-전투와 탐험을 통해 룬을 획득하고, 룬 보드와 무기 진화로 자신만의 빌드를 구성하는 싱글 플레이 액션 RPG입니다.
+매 플레이마다 달라지는 방의 구성과 보상, 성장 선택을 통해 새로운 전투 경험을 제공하며, 총 4개의 챕터와 보스 전투를 중심으로 진행됩니다.
 
-형태 없는 검을 칼리번 또는 클라렌트로 진화시키고, 가웨인과 랜슬롯의 유물, 룬 시너지, 조건과 효과를 조합하는 서약을 통해 매 Run의 전투 방식을 변화시키는 것이 핵심 기획입니다.
+| Project Information | Details |
+| :--- | :--- |
+| Development | 2025.06 ~ |
+| Release | 2026.12.02 |
+| Genre | Roguelike Action RPG |
+| Platform | PC / Steam |
+| Engine | Unity 6 |
+| Language | C# |
+| Developer | Bluetree Games |
 
-| 항목 | 내용 |
-| --- | --- |
-| 개발 기간 | 2025.06 ~ |
-| 정식 출시 | 2026.12.02 |
-| 기술 | Unity 6 · C# · URP · Addressables · UniTask · Steamworks.NET |
-| 주요 콘텐츠 | 4개 챕터 · 룬 보드 · 무기 진화 · 서약 · 보스 전투 |
+### Core Gameplay
+
+- **Action Combat** — 무기별 공격, 회피 및 스킬을 활용한 실시간 전투
+- **Weapon Evolution** — 무기 강화와 진화에 따른 전투 스타일 변화
+- **Rune Board** — 룬 배치 및 시너지 조합을 통한 빌드 구성
+- **Vow System** — 조건과 효과를 조합하는 성장 시스템
+- **Procedural Run** — 시드 기반 방 구성 및 진행 경로 선택
+- **Boss Battle** — 챕터별 보스와 고유 전투 패턴
 
 ### Engineering Highlights
 
-| System | Implementation | Source |
-| --- | --- | --- |
-| Combat | 이동/행동 계층 FSM, 입력 버퍼 | [FSM](https://github.com/bluetree00/RelicFairy/tree/main/Assets/RelicFairy/Shared/Characters/PlayerState/LayerFSM) · [InputBuffer](https://github.com/bluetree00/RelicFairy/blob/main/Assets/RelicFairy/Shared/Characters/Input/InputBuffer.cs) |
-| Weapon | 듀얼 슬롯, 데이터 기반 무기 진화 | [WeaponManager](https://github.com/bluetree00/RelicFairy/blob/main/Assets/RelicFairy/Shared/Characters/Weapon/PlayerWeaponManager.cs) · [Evolution](https://github.com/bluetree00/RelicFairy/blob/main/Assets/RelicFairy/Weapon/Scripts/WeaponEvolutionSO.cs) |
-| Boss AI | 공통 패턴 실행기, 런타임 가중치 분리 | [BossPatternRunner](https://github.com/bluetree00/RelicFairy/blob/main/Assets/RelicFairy/Characters/Monster/Monster/Boss/Core/BossPatternRunner.cs) |
-| Run Flow | 시드 기반 진행 일정, 방 전환 및 보상 복구 | [RunSequencer](https://github.com/bluetree00/RelicFairy/blob/main/Assets/RelicFairy/Systems/Stage/MapGen/RunSequencer.cs) · [RunFlow](https://github.com/bluetree00/RelicFairy/blob/main/Assets/RelicFairy/Systems/Stage/MapGen/RunFlowController.cs) |
-| Progression | 룬 배치/보관 상태 분리, 이벤트 기반 갱신 | [Inventory](https://github.com/bluetree00/RelicFairy/blob/main/Assets/RelicFairy/Systems/Stage/RunGame/RunItemInventory.cs) |
-| Resources | 비동기 로딩, 핸들 관리, 오브젝트 풀링 | [Addressables](https://github.com/bluetree00/RelicFairy/blob/main/Assets/RelicFairy/Systems/Managers/Scripts/AddressableManager.cs) · [Pooling](https://github.com/bluetree00/RelicFairy/blob/main/Assets/RelicFairy/Systems/Managers/Scripts/ObjectPoolerManager.cs) |
+| System | Technical Implementation |
+| :--- | :--- |
+| Combat | Layered FSM, Input Buffer, 무기별 전투 처리 |
+| Weapon | 듀얼 무기 슬롯, ScriptableObject 기반 무기 데이터 및 진화 |
+| Boss AI | 공통 패턴 실행기, 패턴 선택 및 런타임 가중치 관리 |
+| Run Flow | 시드 기반 방 진행, 보상 및 저장 상태 관리 |
+| Progression | 룬 인벤토리, 배치 상태 및 성장 효과 관리 |
+| Resource | Addressables, Object Pooling, UniTask |
+| UI | Provider / Presenter / View, 이벤트 기반 갱신 |
+| Platform | Steamworks.NET, Windows Build |
 
-[프로젝트 상세 소개](https://github.com/bluetree00/RelicFairy#readme) · [개발 커밋](https://github.com/bluetree00/RelicFairy/commits/main/) · [브랜치](https://github.com/bluetree00/RelicFairy/branches)
+<details>
+<summary><b>Explore Source Code — 주요 시스템 코드 살펴보기</b></summary>
 
-## Selected Projects
+<br/>
 
-| Project | Description |
-| --- | --- |
-| <img width="220" src="https://github.com/user-attachments/assets/5320aaf3-9303-45cc-b9b2-53b718117be3" alt="EVE TERRACIDE" /> | **EVE TERRACIDE** · 3D Action RPG<br/>Unity / C#<br/>플레이어 전투, FSM 기반 보스 패턴, 퀘스트 및 대화 시스템 |
-| <img width="220" src="https://github.com/user-attachments/assets/f3c75dcd-1f44-4d29-b0f1-11c2540b763f" alt="StellaWave" /> | **StellaWave** · TPS Defense<br/>Unity / C#<br/>건축과 디펜스를 결합한 팀 게임 개발 프로젝트 |
-| <a href="https://github.com/loremtho/SHA_Project"><img width="220" src="https://github.com/user-attachments/assets/b6e56c67-ec80-4e0b-89da-a5ca906afd37" alt="SHA Project" /></a> | **SHA Project** · AI Image Generation<br/>Python / Django / Stable Diffusion<br/>이미지 생성 웹 서비스 및 백엔드 데이터베이스 구현<br/>[Repository](https://github.com/loremtho/SHA_Project) |
+| System | Source Code |
+| :--- | :--- |
+| Input Buffer | [InputBuffer.cs](https://github.com/bluetree00/RelicFairy/blob/main/Assets/RelicFairy/Shared/Characters/Input/InputBuffer.cs) |
+| Layered FSM | [LayerFSM](https://github.com/bluetree00/RelicFairy/tree/main/Assets/RelicFairy/Shared/Characters/PlayerState/LayerFSM) |
+| Weapon Management | [PlayerWeaponManager.cs](https://github.com/bluetree00/RelicFairy/blob/main/Assets/RelicFairy/Shared/Characters/Weapon/PlayerWeaponManager.cs) |
+| Weapon Evolution | [WeaponEvolutionSO.cs](https://github.com/bluetree00/RelicFairy/blob/main/Assets/RelicFairy/Weapon/Scripts/WeaponEvolutionSO.cs) |
+| Boss AI | [BossPatternRunner.cs](https://github.com/bluetree00/RelicFairy/blob/main/Assets/RelicFairy/Characters/Monster/Monster/Boss/Core/BossPatternRunner.cs) |
+| Run Sequence | [RunSequencer.cs](https://github.com/bluetree00/RelicFairy/blob/main/Assets/RelicFairy/Systems/Stage/MapGen/RunSequencer.cs) |
+| Run Flow | [RunFlowController.cs](https://github.com/bluetree00/RelicFairy/blob/main/Assets/RelicFairy/Systems/Stage/MapGen/RunFlowController.cs) |
+| Rune Inventory | [RunItemInventory.cs](https://github.com/bluetree00/RelicFairy/blob/main/Assets/RelicFairy/Systems/Stage/RunGame/RunItemInventory.cs) |
+| Addressables | [AddressableManager.cs](https://github.com/bluetree00/RelicFairy/blob/main/Assets/RelicFairy/Systems/Managers/Scripts/AddressableManager.cs) |
+| Object Pooling | [ObjectPoolerManager.cs](https://github.com/bluetree00/RelicFairy/blob/main/Assets/RelicFairy/Systems/Managers/Scripts/ObjectPoolerManager.cs) |
 
-## Technical Skills
+</details>
 
-| Category | Skills |
-| --- | --- |
-| Core | ![CSharp](https://img.shields.io/badge/C%23-512BD4?style=flat-square) ![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity) |
-| Gameplay | FSM · Input System · Animator · Physics · AI Navigation |
-| Architecture | ScriptableObject · Service Locator · Interface · Event-driven UI |
-| Runtime | Addressables · Object Pooling · UniTask · Save / Load |
-| Platform | Steamworks.NET · Windows Build |
-| Tools | Git · GitHub · VS Code · Claude Code · Unity MCP |
-| Additional / Learning | C · C++ · Python · Django · Unreal Engine · MySQL |
+> 상세 게임 기획, 시스템 아키텍처 및 기술 구현 내용은 프로젝트 저장소에서 확인할 수 있습니다.
 
-## Development Activity
+[**Project Documentation →**](https://github.com/bluetree00/RelicFairy#readme)
 
-아래 통계는 외부 서비스가 제공하는 공개 기여 기록이며, 비공개 저장소 및 전체 브랜치의 작업량을 모두 나타내지는 않습니다.
+---
+
+## 02. Selected Projects
+
+<table>
+  <tr>
+    <td width="40%" align="center">
+      <img width="300" src="https://github.com/user-attachments/assets/5320aaf3-9303-45cc-b9b2-53b718117be3" alt="EVE TERRACIDE"/>
+    </td>
+    <td width="60%">
+      <h3>EVE TERRACIDE</h3>
+      <b>3D Action RPG</b>
+      <br/><br/>
+      Unity / C#
+      <br/><br/>
+      • 플레이어 전투 및 스킬 시스템<br/>
+      • FSM 기반 보스 전투 패턴<br/>
+      • 퀘스트 및 대화 시스템
+    </td>
+  </tr>
+  <tr>
+    <td width="40%" align="center">
+      <img width="300" src="https://github.com/user-attachments/assets/f3c75dcd-1f44-4d29-b0f1-11c2540b763f" alt="StellaWave"/>
+    </td>
+    <td width="60%">
+      <h3>StellaWave</h3>
+      <b>TPS Defense</b>
+      <br/><br/>
+      Unity / C#
+      <br/><br/>
+      • TPS 기반 전투 시스템<br/>
+      • 건축과 디펜스를 결합한 게임플레이<br/>
+      • 팀 기반 게임 개발
+    </td>
+  </tr>
+  <tr>
+    <td width="40%" align="center">
+      <a href="https://github.com/loremtho/SHA_Project">
+        <img width="300" src="https://github.com/user-attachments/assets/b6e56c67-ec80-4e0b-89da-a5ca906afd37" alt="SHA Project"/>
+      </a>
+    </td>
+    <td width="60%">
+      <h3>SHA Project</h3>
+      <b>AI Image Generation Service</b>
+      <br/><br/>
+      Python / Django / Stable Diffusion
+      <br/><br/>
+      • AI 이미지 생성 웹 서비스<br/>
+      • 백엔드 및 데이터베이스 구현<br/>
+      • 생성형 AI 활용 프로젝트
+      <br/><br/>
+      <a href="https://github.com/loremtho/SHA_Project">View Repository</a>
+    </td>
+  </tr>
+</table>
+
+---
+
+## 03. Technical Skills
+
+### Core Technologies
+
+<p>
+  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Unity-222222?style=for-the-badge&logo=unity&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</p>
+
+### Unity & Game Development
+
+<p>
+  <img src="https://img.shields.io/badge/URP-2563EB?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Addressables-2563EB?style=flat-square"/>
+  <img src="https://img.shields.io/badge/UniTask-2563EB?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Input%20System-2563EB?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Cinemachine-2563EB?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Steamworks.NET-171A21?style=flat-square&logo=steam"/>
+</p>
+
+| Area | Knowledge & Experience |
+| :--- | :--- |
+| Gameplay | FSM, Animator, Physics, Input System, AI Navigation |
+| Architecture | OOP, Interface, ScriptableObject, Service Locator |
+| Runtime | Object Pooling, Async Programming, Resource Management |
+| UI | uGUI, TextMeshPro, Event-driven UI |
+| Data | CSV, JSON, Save / Load, Runtime Data |
+| Platform | Steam Integration, Windows Build |
+
+### Development Tools
+
+<p>
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Unity%20MCP-222222?style=flat-square&logo=unity"/>
+  <img src="https://img.shields.io/badge/Unity%20Profiler-222222?style=flat-square"/>
+</p>
+
+### Additional Experience & Learning
+
+<p>
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=white"/>
+  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Unreal%20Engine-313131?style=flat-square&logo=unrealengine&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
+</p>
+
+---
+
+## 04. Development Activity
+
+### Contribution Graph
 
 <div align="center">
-  <a href="https://github.com/bluetree00?tab=overview"><img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=bluetree00&theme=github-compact&hide_border=true&area=true" alt="Recent GitHub contribution activity" /></a>
+  <a href="https://github.com/bluetree00?tab=overview">
+    <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=bluetree00&amp;bg_color=0d1117&amp;color=c9d1d9&amp;line=58a6ff&amp;point=58a6ff&amp;area=true&amp;hide_border=true" alt="GitHub Contribution Graph"/>
+  </a>
 </div>
+
+### Development Records
+
+| Activity | Link |
+| :--- | :--- |
+| GitHub Contribution History | [View Activity](https://github.com/bluetree00?tab=overview) |
+| RelicFairy Main Branch | [View Commits](https://github.com/bluetree00/RelicFairy/commits/main/) |
+| RelicFairy Author History | [View My Commits](https://github.com/bluetree00/RelicFairy/commits/main/?author=bluetree00) |
+| RelicFairy Branches | [View Branches](https://github.com/bluetree00/RelicFairy/branches) |
+| RelicFairy Pull Requests | [View Pull Requests](https://github.com/bluetree00/RelicFairy/pulls?q=is%3Apr) |
+
+<sub>공개 기여 그래프는 비공개 저장소 및 모든 브랜치의 작업량을 포함하지 않을 수 있습니다.</sub>
+
+---
+
+## 05. Development Workflow
 
 <div align="center">
-  <a href="https://github.com/bluetree00?tab=overview"><img width="48%" src="https://github-readme-stats.vercel.app/api?username=bluetree00&show_icons=true&hide_border=true&theme=transparent" alt="GitHub statistics" /></a>
-  <a href="https://github.com/bluetree00?tab=overview"><img width="48%" src="https://streak-stats.demolab.com?user=bluetree00&theme=transparent&hide_border=true" alt="GitHub contribution streak" /></a>
+
+**Game Design → Architecture → Implementation → Validation → Release**
+
 </div>
 
-| Development Records | Links |
-| --- | --- |
-| GitHub contribution history | [Profile activity](https://github.com/bluetree00?tab=overview) |
-| RelicFairy commit history | [All main commits](https://github.com/bluetree00/RelicFairy/commits/main/) |
-| RelicFairy author-filtered history | [bluetree00 commits](https://github.com/bluetree00/RelicFairy/commits/main/?author=bluetree00) |
-| Branch history | [Branches](https://github.com/bluetree00/RelicFairy/branches) |
+| Phase | Description |
+| :--- | :--- |
+| Planning | 게임 기획 및 기능 요구사항 정의 |
+| Architecture | 시스템 책임 분리 및 데이터 구조 설계 |
+| Implementation | 게임플레이 및 콘텐츠 구현 |
+| Validation | 컴파일 확인, 플레이 테스트, 디버깅 |
+| Release | 빌드, 플랫폼 연동 및 출시 |
 
-## Development Workflow
+### AI-Assisted Development
 
-기획 및 요구사항 정의 → 시스템 설계 → 구현 → 컴파일 및 플레이 테스트 → 수정 → 빌드 및 출시
+Claude Code와 Unity MCP 등 AI 개발 도구를 활용하여 코드 작성, 리팩터링, 디버깅 및 반복적인 개발 작업을 보조합니다.
 
-AI 개발 도구를 활용한 코드 작성과 리팩터링, 디버깅을 병행하며 프로젝트 단위 개발 규칙과 검증 절차를 관리합니다.
+프로젝트 개발 규칙과 검증 절차를 문서화하고, 컴파일 및 플레이 테스트를 통해 변경 사항을 확인하는 개발 방식을 지향합니다.
 
-[개발 지침](https://github.com/bluetree00/RelicFairy/blob/main/CLAUDE.md) · [Editor Debug Tools](https://github.com/bluetree00/RelicFairy/tree/main/Assets/RelicFairy/Editor/Debug)
+- [Project Development Guidelines](https://github.com/bluetree00/RelicFairy/blob/main/CLAUDE.md)
+- [Unity Editor Debug Tools](https://github.com/bluetree00/RelicFairy/tree/main/Assets/RelicFairy/Editor/Debug)
+
+---
 
 ## Contact
 
-- Email: [bg000727@naver.com](mailto:bg000727@naver.com)
-- GitHub: [bluetree00](https://github.com/bluetree00)
-- Development Community: [네이버 개발 카페](https://cafe.naver.com/bluetree00)
-
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2563EB&height=90&section=footer" alt="" />
+
+<a href="mailto:bg000727@naver.com">
+  <img src="https://img.shields.io/badge/Email-bg000727%40naver.com-2563EB?style=flat-square"/>
+</a>
+<a href="https://github.com/bluetree00">
+  <img src="https://img.shields.io/badge/GitHub-bluetree00-181717?style=flat-square&logo=github"/>
+</a>
+<a href="https://cafe.naver.com/bluetree00">
+  <img src="https://img.shields.io/badge/Naver-Development%20Community-03C75A?style=flat-square&logo=naver&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<sub>Game Client Developer · Bluetree Games</sub>
+
 </div>
